@@ -272,7 +272,7 @@ instance.json         실행 중인 서버 정보
 |---|---|
 | 상태 | `GET /api/health`, `GET /api/state`, `POST /api/ping`, `POST /api/quit` |
 | 연결 | `POST /api/connect`, `/api/disconnect`, `/api/consent`, `/api/models/select` |
-| AI | `POST /api/ai/organize`, `/research`, `/generate`, `/images`, `/edit-text`, `/translate`, `GET /api/jobs/:id` |
+| AI | `POST /api/ai/organize`, `/research`(정보 검색·사진 분석 겸용), `/generate`, `/images`, `/edit-text`, `/translate`, `GET /api/jobs/:id` |
 | 프로젝트 | `GET/PUT /api/projects/:id`, `GET /api/projects/current`, 이미지 업로드·조회, 백업 `GET …/backup`, 복원 `POST /api/projects/import` |
 | 검수 | `POST /api/projects/:id/review/export`, `POST …/review/import` |
 
